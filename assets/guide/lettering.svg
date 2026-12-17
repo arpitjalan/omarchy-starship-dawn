@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 335" width="1000" height="335" role="img" aria-labelledby="title desc">
+  <title id="title">Five shades of lettering on Dawn’s ink</title>
+  <desc id="desc">Five lines of a launch log brighten from muted green-gray to bright ivory. Each line is set in its own color, with the matching palette key and hex value beside it.</desc>
+  <defs>
+    <path id="spark" d="M0-18Q1-2 14 0Q1 2 0 18Q-1 2-14 0Q-1-2 0-18"/>
+  </defs>
+  <rect width="1000" height="335" fill="#1e282b"/>
+  <path d="M42 42V293M480 0V335" stroke="#486356" stroke-dasharray="2 6" stroke-width="1.5"/>
+  <g font-family="'Liberation Mono', monospace" font-size="26">
+    <g fill="#8ea399">
+      <circle cx="42" cy="42" r="4"/>
+      <text x="83" y="54" font-family="Georgia, 'Times New Roman', serif" font-size="35">The pad is still.</text>
+      <text x="514" y="51">muted</text>
+      <text x="850" y="51">#8EA399</text>
+    </g>
+    <g fill="#a3b5a9">
+      <use xlink:href="#spark" transform="translate(42 105) scale(.55)"/>
+      <text x="83" y="117" font-family="Georgia, 'Times New Roman', serif" font-size="35">A light on the tower.</text>
+      <text x="514" y="114">dark_foreground</text>
+      <text x="850" y="114">#A3B5A9</text>
+    </g>
+    <g fill="#c3cbb9">
+      <use xlink:href="#spark" transform="translate(42 168) scale(.75)"/>
+      <text x="83" y="180" font-family="Georgia, 'Times New Roman', serif" font-size="35">Steam drifts east.</text>
+      <text x="514" y="177">light_foreground</text>
+      <text x="850" y="177">#C3CBB9</text>
+    </g>
+    <g fill="#e2dac1">
+      <use xlink:href="#spark" transform="translate(42 231)"/>
+      <text x="83" y="243" font-family="Georgia, 'Times New Roman', serif" font-size="35">The engines catch.</text>
+      <text x="514" y="240">foreground</text>
+      <text x="850" y="240">#E2DAC1</text>
+    </g>
+    <g fill="#fff1d8">
+      <use xlink:href="#spark" transform="translate(42 294) scale(1.25)"/>
+      <circle cx="42" cy="294" r="23" fill="none" stroke="#fff1d8" stroke-opacity=".4"/>
+      <text x="83" y="306" font-family="Georgia, 'Times New Roman', serif" font-size="35">Liftoff.</text>
+      <text x="514" y="303">bright_foreground</text>
+      <text x="850" y="303">#FFF1D8</text>
+    </g>
+  </g>
+</svg>

@@ -67,7 +67,7 @@ channels, stays at 100%.
 You can use either case in the file. `#ffab73` and `#FFAB73` give you
 exactly the same color.
 
-[See how Starship, Everforest and Kanagawa shaped Dawn →](README.md#how-three-themes-shaped-dawn)
+[Compare Starship, Everforest and Kanagawa with Dawn →](README.md#how-three-themes-shaped-dawn)
 
 ## The palette
 
@@ -98,6 +98,8 @@ how much brighter it looks against the nearest ridge.
 Imagine a page where the date, the headline and every footnote were
 equally bright. How would you know where to start? These shades let you
 change the emphasis without adding another color.
+
+![Each line of the launch log gets brighter, from “The pad is still” in muted green-gray to “Liftoff” in bright ivory.](assets/guide/lettering.svg)
 
 | Setting | Color | Where to look |
 | --- | --- | --- |
@@ -179,10 +181,12 @@ word will change. The border will keep the colors of the launch.
 
 ![Two illustrations of the same menu. Editor changes from apricot to sea green while the rose and apricot border stays the same.](assets/guide/first-edit.svg)
 
-**1. Make a practice copy.** If Dawn isn’t installed yet, run just the
-[setup commands](README.md#installation). Keep this terminal open so it
-remembers the folder names. Continue only after the copy succeeds. If the
-folder already exists, change `dawn-study` to a new name and repeat this step.
+**1. Make a practice copy.** If Dawn isn’t installed yet, open **Preview
+Dawn before switching** under [Installation](README.md#installation) and
+run that block to keep your current theme active. Keep this terminal open
+so it remembers the folder names. Continue only after the copy succeeds.
+If the folder already exists, change `dawn-study` to a new name and repeat
+this step.
 
 ```bash
 dawn="$HOME/.config/omarchy/themes/starship-dawn"

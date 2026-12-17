@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 548" width="1200" height="548" role="img" aria-labelledby="title desc">
+  <title id="title">Dawn’s six wallpapers in rotation order</title>
+  <desc id="desc">Six miniature illustrations. A rocket rises through pink smoke, a plume hangs over the coast, engine bells glow, a rocket waits on the pad, pines emerge from mist and a wave curls above a distant peak.</desc>
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#254448"/><stop offset=".55" stop-color="#80a191"/><stop offset="1" stop-color="#ffda98"/>
+    </linearGradient>
+    <linearGradient id="pad" x2="0" y2="1">
+      <stop stop-color="#80586a"/><stop offset=".56" stop-color="#e7937c"/><stop offset="1" stop-color="#ffda98"/>
+    </linearGradient>
+    <linearGradient id="flame" x2="0" y2="1">
+      <stop stop-color="#fff1d8"/><stop offset=".6" stop-color="#ffda98"/><stop offset="1" stop-color="#fb948e"/>
+    </linearGradient>
+    <radialGradient id="bell">
+      <stop stop-color="#172023"/><stop offset=".55" stop-color="#572f3c"/>
+      <stop offset=".88" stop-color="#ec846a"/><stop offset="1" stop-color="#ffda98"/>
+    </radialGradient>
+    <path id="ship" fill="#15252c" d="M0 0Q-6 6-6 18L-12 26V30L-6 28V38L-10 45V49L-6 48V76L-12 87V92L-6 90V96H6V90L12 92V87L6 76V48L10 49V45L6 38V28L12 30V26L6 18Q6 6 0 0Z"/>
+    <path id="star" d="M0-10Q0-1 8 0Q0 1 0 10Q0 1-8 0Q0-1 0-10" fill="#fff1d8"/>
+    <g id="nozzle">
+      <circle r="23" fill="#11181a" stroke="#844c4e" stroke-width="2"/>
+      <circle r="18" fill="url(#bell)"/>
+      <circle r="6" fill="#11181a" stroke="#f39c5d" stroke-width="1.2"/>
+      <path d="M-20 0A20 20 0 0 1-10-17" stroke="#ffda98" stroke-width="2" fill="none"/>
+    </g>
+    <g id="sector">
+      <path d="M0-47V-196M-9-136L-30-173M9-136L30-173" fill="none" stroke="#a26457" stroke-width="3"/>
+      <use xlink:href="#nozzle" y="-56"/>
+      <use xlink:href="#nozzle" x="-29" y="-104"/>
+      <use xlink:href="#nozzle" x="29" y="-104"/>
+      <use xlink:href="#nozzle" x="-60" y="-152"/>
+      <use xlink:href="#nozzle" y="-152"/>
+      <use xlink:href="#nozzle" x="60" y="-152"/>
+    </g>
+    <path id="pine" d="M0-62L-6-43L-3-45L-10-29L-5-32L-14-15L-7-18L-18 1L0-3L17 0L7-18L13-16L5-32L10-29L3-45L6-43Z"/>
+    <g id="grove">
+      <use xlink:href="#pine" transform="scale(.72 .82)"/>
+      <use xlink:href="#pine" transform="translate(17 1) scale(.55 .53)"/>
+      <use xlink:href="#pine" transform="translate(32 2) scale(.7 .97)"/>
+      <use xlink:href="#pine" transform="translate(49 0) scale(.6 .61)"/>
+      <use xlink:href="#pine" transform="translate(68 1) scale(.94 1.26)"/>
+      <use xlink:href="#pine" transform="translate(85 3) scale(.74 .71)"/>
+    </g>
+    <clipPath id="frame"><rect width="384" height="203" rx="7"/></clipPath>
+  </defs>
+  <rect width="1200" height="548" fill="#11181a"/>
+
+  <!-- The green sky and the light inside the smoke. -->
+  <g transform="translate(12 12)" clip-path="url(#frame)">
+    <rect width="384" height="203" fill="url(#dawn)"/>
+    <circle cx="192" cy="117" r="80" fill="#ffab73"/>
+    <circle cx="192" cy="117" r="90" fill="none" stroke="#ffda98" stroke-dasharray="2 5"/>
+    <path d="M0 85L61 81L126 87H0ZM288 61L358 53L421 57Z" fill="#fff1d8" opacity=".58"/>
+    <use xlink:href="#star" x="75" y="44"/><use xlink:href="#star" x="299" y="25"/>
+    <use xlink:href="#ship" x="192" y="12"/>
+    <path d="M187 108L168 184H216L197 108Z" fill="url(#flame)"/>
+    <path d="M188 108L192 149L196 108Z" fill="#fff1d8"/>
+    <path fill="#83616b" d="M0 94Q43 76 57 109Q97 98 101 127Q136 117 146 155Q192 171 236 156Q251 113 282 130Q303 74 332 98Q348 77 384 81V203H0Z"/>
+    <path fill="#e7a0af" d="M0 143Q39 110 67 146Q110 124 123 162Q156 131 181 168L215 170Q234 138 265 150Q274 116 318 136Q332 101 384 125V203H0Z"/>
+    <path fill="#ffda98" d="M70 198Q87 149 130 178Q134 155 164 160Q175 131 192 148Q208 130 228 158Q262 155 270 177Q300 165 328 198Z"/>
+    <path fill="#fff1d8" d="M130 199Q138 171 168 181Q185 138 211 174Q239 170 254 201Z"/>
+    <path fill="#1e282b" d="M0 156L52 185L98 179L160 197H241L320 174L350 178L384 151V206H0Z"/>
+  </g>
+
+  <!-- A long view of the coastline. -->
+  <g transform="translate(408 12)" clip-path="url(#frame)">
+    <rect width="384" height="203" fill="#254459"/>
+    <path d="M-10 13C162 16 198 105 396 92V222H-10Z" fill="#487589"/>
+    <path d="M-10 54C55 50 153 114 259 102S328 119 393 110" fill="none" stroke="#80c1b2" stroke-width="2"/>
+    <path d="M-10 63C101 49 172 161 273 128S342 158 396 138V209H-10Z" fill="#ffda98"/>
+    <path d="M-10 69C101 55 168 167 273 134S342 164 396 144V209H-10Z" fill="#648276"/>
+    <path d="M-20 94Q27 71 75 119T144 151Q211 139 192 209H114Q108 180 49 167T-20 120ZM380 211Q363 182 336 190T282 166Q239 167 222 210Z" fill="#284a51"/>
+    <path d="M-5 199L170 172L200 146L240 163L272 206" fill="none" stroke="#d7b28d" stroke-width="4"/>
+    <circle cx="184" cy="160" r="37" fill="#e7a0af" opacity=".53"/>
+    <g transform="translate(204 12) rotate(9) scale(.69)">
+      <use xlink:href="#ship"/>
+      <path d="M-6 96L-33 206H33L6 96Z" fill="url(#flame)"/>
+      <path d="M-4 96L0 180L4 96Z" fill="white"/>
+    </g>
+    <path fill="#e79478" d="M49 173Q68 131 109 146Q112 113 142 127Q153 102 178 126Q218 98 229 133Q256 123 263 150Q306 132 325 171Q271 163 245 185Q204 211 171 183Q129 194 113 166Z"/>
+    <path fill="#ffda98" d="M82 169Q90 139 128 150Q133 127 160 140Q174 100 197 130Q225 119 228 146Q271 141 288 171Q250 157 220 175Q189 201 173 167Q157 186 128 164Z"/>
+    <path fill="#fff1d8" d="M127 162Q145 137 166 153Q183 115 194 146Q208 136 229 161Q205 158 187 175Q164 155 127 162Z"/>
+    <path d="M27 19L99 25L58 26ZM246 34L344 38L263 42ZM292 64L383 64L344 70Z" fill="#acd0ef" opacity=".6"/>
+  </g>
+
+  <!-- Glowing bells in a radial pattern. -->
+  <g transform="translate(804 12)" clip-path="url(#frame)">
+    <rect width="384" height="203" fill="#55333d"/>
+    <g transform="translate(192 112) rotate(10)">
+      <circle r="199" fill="#241f27" stroke="#ffab73" stroke-width="4"/>
+      <circle r="188" fill="none" stroke="#d08062" stroke-width="5" stroke-dasharray="2 9"/>
+      <circle r="133" fill="#422933" stroke="#a26457" stroke-width="3"/>
+      <use xlink:href="#sector"/>
+      <use xlink:href="#sector" transform="rotate(60)"/>
+      <use xlink:href="#sector" transform="rotate(120)"/>
+      <use xlink:href="#sector" transform="rotate(180)"/>
+      <use xlink:href="#sector" transform="rotate(240)"/>
+      <use xlink:href="#sector" transform="rotate(300)"/>
+      <use xlink:href="#nozzle"/>
+    </g>
+  </g>
+
+  <!-- Sunrise behind the launch tower. -->
+  <g transform="translate(12 280)" clip-path="url(#frame)">
+    <rect width="384" height="203" fill="url(#pad)"/>
+    <circle cx="235" cy="138" r="83" fill="#ffda98"/>
+    <circle cx="235" cy="138" r="64" fill="#fff1d8"/>
+    <use xlink:href="#star" x="318" y="31"/>
+    <path d="M0 69L120 68L46 60H0ZM224 97L320 87L384 93L292 101ZM48 118L96 113L225 120Z" fill="#e7a0af"/>
+    <path d="M0 164Q78 149 147 166T269 157Q320 141 390 165V203H0Z" fill="#b06869"/>
+    <path d="M0 177L109 169L218 180L384 164V203H0Z" fill="#563947"/>
+    <path d="M0 192L63 184L118 186L188 177L252 185L384 179V203H0Z" fill="#1e282b"/>
+    <g stroke="#1e282b" stroke-width="4" fill="none">
+      <path d="M122 185V28H143V185M122 28L143 54L122 79L143 106L122 132L143 158L122 184M143 28L122 54L143 79L122 106L143 132L122 158L143 184"/>
+      <path d="M144 66H174M144 105H174M144 137H174M121 26H149M131 10V27"/>
+    </g>
+    <use xlink:href="#ship" transform="translate(179 33) scale(1.1 1.42)"/>
+    <path d="M161 168H197V186H161ZM49 191V167H80V188ZM302 185V155H309V185Z" fill="#1e282b"/>
+  </g>
+
+  <!-- Three ridges disappearing into mist. -->
+  <g transform="translate(408 280)" clip-path="url(#frame)">
+    <rect width="384" height="203" fill="#bdc9ac"/>
+    <circle cx="124" cy="64" r="37" fill="#fff1d8"/>
+    <path d="M0 61L54 79L91 70L155 98L222 62L259 74L331 48L384 50V203H0Z" fill="#8ea399"/>
+    <path d="M0 96Q73 74 140 103T270 86L384 65V203H0Z" fill="#648276"/>
+    <g fill="#648276">
+      <use xlink:href="#grove" transform="translate(185 115) rotate(-8) scale(.58 .32)"/>
+      <use xlink:href="#grove" transform="translate(235 104) rotate(-16) scale(.55 .43)"/>
+      <use xlink:href="#grove" transform="translate(287 92) rotate(-9) scale(.67 .48)"/>
+    </g>
+    <path d="M0 97Q140 145 242 112T384 118V151L0 173Z" fill="#aabca3"/>
+    <g fill="#365751">
+      <path d="M0 98L105 116L196 148L263 117L384 88V203H0Z"/>
+      <use xlink:href="#grove" transform="translate(8 117) rotate(13) scale(.93 .67)"/>
+      <use xlink:href="#grove" transform="translate(93 139) rotate(14) scale(.7 .47)"/>
+      <use xlink:href="#grove" transform="translate(227 148) rotate(-12) scale(.72 .63)"/>
+      <use xlink:href="#grove" transform="translate(291 129) rotate(-13) scale(1 .88)"/>
+    </g>
+    <path d="M0 140Q79 139 148 168T309 156L384 143V203H0Z" fill="#7f9b88"/>
+    <g fill="#192e30">
+      <path d="M0 145L124 183L169 194L220 174L307 136L384 107V203H0Z"/>
+      <use xlink:href="#grove" transform="translate(3 164) rotate(17) scale(1.28 1.08)"/>
+      <use xlink:href="#grove" transform="translate(155 202) rotate(-10) scale(1 .64)"/>
+      <use xlink:href="#grove" transform="translate(236 183) rotate(-16) scale(.93 .92)"/>
+      <use xlink:href="#grove" transform="translate(317 153) rotate(-9) scale(1.33 1.44)"/>
+    </g>
+  </g>
+
+  <!-- A curl of foam and a distant mountain. -->
+  <g transform="translate(804 280)" clip-path="url(#frame)">
+    <rect width="384" height="203" fill="#e2dac1"/>
+    <circle cx="276" cy="70" r="46" fill="#ed9979"/>
+    <path d="M221 78L317 69L339 75L385 79ZM246 51L301 44L332 48Z" fill="#fff1d8"/>
+    <path d="M165 161L236 135L273 104H283L316 133L384 150V203H0Z" fill="#426184"/>
+    <path d="M253 121L273 104H283L303 122L287 116L278 122L274 114Z" fill="#fff1d8"/>
+    <path d="M0 121Q24 124 56 66C114-36 213 22 221 77Q192 53 177 83Q164 72 144 91C123 110 162 148 239 153Q301 158 384 119V204H0Z" fill="#1f384f"/>
+    <path d="M0 157Q51 143 79 86Q115 21 168 56Q117 49 99 109Q68 169 0 193ZM80 204Q133 157 120 101Q114 163 203 183Q155 186 134 176Z" fill="#5584a1"/>
+    <path d="M0 126Q27 109 51 64C115-51 217 19 231 87Q214 68 202 70Q218 78 212 96Q200 76 185 83Q170 85 169 101Q164 83 173 75Q154 77 141 100Q140 75 164 65Q116 32 84 82Q109 26 157 42Q107 15 68 78Q92 70 96 87Q80 80 66 104Q70 88 55 100Q29 122 0 126Z" fill="#fff1d8"/>
+    <path d="M137 123Q221 205 384 123V144Q267 216 159 159ZM163 180Q244 214 384 160V177Q271 222 163 180Z" fill="#8fb4df"/>
+    <path d="M264 165Q321 153 384 116V124Q331 162 264 165ZM0 178Q58 157 74 120Q58 162 0 188Z" fill="#fff1d8"/>
+    <g fill="#fff1d8">
+      <circle cx="187" cy="102" r="4"/><circle cx="205" cy="110" r="2.5"/><circle cx="233" cy="94" r="3"/>
+      <circle cx="35" cy="62" r="4"/><circle cx="66" cy="30" r="3"/><circle cx="255" cy="87" r="3"/>
+    </g>
+  </g>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="31" text-anchor="middle" fill="#fff1d8">
+    <text x="204" y="254">Flight 14 Dawn</text>
+    <text x="600" y="254">Starbase Liftoff</text>
+    <text x="996" y="254">Engine Cluster</text>
+    <text x="204" y="524">Morning Pad</text>
+    <text x="600" y="524">Tree Tops</text>
+    <text x="996" y="524">Kanagawa</text>
+  </g>
+</svg>

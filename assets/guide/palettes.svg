@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+  <title id="title">Starship Dawn and its three source palettes</title>
+  <desc id="desc">Each row shows the theme’s text and background, followed by its accent, selection, red, yellow, green, cyan, blue and magenta. Starship uses orange for both accent and green. Dawn uses apricot and sage.</desc>
+  <g font-family="'Liberation Sans', sans-serif" font-size="24">
+    <rect width="1200" height="60" fill="#172023"/>
+    <g text-anchor="middle" fill="#e2dac1">
+      <text x="300" y="39">Accent</text>
+      <text x="420" y="39">Selection</text>
+      <text x="540" y="39">Red</text>
+      <text x="660" y="39">Yellow</text>
+      <text x="780" y="39">Green</text>
+      <text x="900" y="39">Cyan</text>
+      <text x="1020" y="39">Blue</text>
+      <text x="1140" y="39">Magenta</text>
+    </g>
+    <g transform="translate(0 60)">
+      <rect width="1200" height="90" fill="#1c1c1e"/>
+      <text x="32" y="55" font-size="32" font-weight="bold" fill="#f5f5f7">Starship</text>
+      <circle cx="300" cy="45" r="28" fill="#ff9f0a"/>
+      <circle cx="420" cy="45" r="28" fill="#3a3a3c"/>
+      <circle cx="540" cy="45" r="28" fill="#ff5f4a"/>
+      <circle cx="660" cy="45" r="28" fill="#ffc27a"/>
+      <circle cx="780" cy="45" r="28" fill="#ff9f0a"/>
+      <circle cx="900" cy="45" r="28" fill="#a6dcef"/>
+      <circle cx="1020" cy="45" r="28" fill="#8fb8de"/>
+      <circle cx="1140" cy="45" r="28" fill="#ff8fa3"/>
+    </g>
+    <g transform="translate(0 150)">
+      <rect width="1200" height="90" fill="#2d353b"/>
+      <text x="32" y="55" font-size="32" font-weight="bold" fill="#d3c6aa">Everforest</text>
+      <circle cx="300" cy="45" r="28" fill="#7fbbb3"/>
+      <circle cx="420" cy="45" r="28" fill="#3d484d"/>
+      <circle cx="540" cy="45" r="28" fill="#e67e80"/>
+      <circle cx="660" cy="45" r="28" fill="#dbbc7f"/>
+      <circle cx="780" cy="45" r="28" fill="#a7c080"/>
+      <circle cx="900" cy="45" r="28" fill="#83c092"/>
+      <circle cx="1020" cy="45" r="28" fill="#7fbbb3"/>
+      <circle cx="1140" cy="45" r="28" fill="#d699b6"/>
+    </g>
+    <g transform="translate(0 240)">
+      <rect width="1200" height="90" fill="#1f1f28"/>
+      <text x="32" y="55" font-size="32" font-weight="bold" fill="#dcd7ba">Kanagawa</text>
+      <circle cx="300" cy="45" r="28" fill="#dcd7ba"/>
+      <circle cx="420" cy="45" r="28" fill="#363646"/>
+      <circle cx="540" cy="45" r="28" fill="#c34043"/>
+      <circle cx="660" cy="45" r="28" fill="#c0a36e"/>
+      <circle cx="780" cy="45" r="28" fill="#76946a"/>
+      <circle cx="900" cy="45" r="28" fill="#6a9589"/>
+      <circle cx="1020" cy="45" r="28" fill="#7e9cd8"/>
+      <circle cx="1140" cy="45" r="28" fill="#957fb8"/>
+    </g>
+    <g transform="translate(0 330)">
+      <rect width="1200" height="90" fill="#1e282b"/>
+      <text x="32" y="55" font-size="32" font-weight="bold" fill="#e2dac1">Dawn</text>
+      <circle cx="300" cy="45" r="28" fill="#ffab73"/>
+      <circle cx="420" cy="45" r="28" fill="#486356"/>
+      <circle cx="540" cy="45" r="28" fill="#fb948e"/>
+      <circle cx="660" cy="45" r="28" fill="#e6bf7c"/>
+      <circle cx="780" cy="45" r="28" fill="#a7c489"/>
+      <circle cx="900" cy="45" r="28" fill="#80c1b2"/>
+      <circle cx="1020" cy="45" r="28" fill="#8fb4df"/>
+      <circle cx="1140" cy="45" r="28" fill="#d6a1c7"/>
+    </g>
+  </g>
+</svg>
