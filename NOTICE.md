@@ -2,8 +2,9 @@
 
 ## Starship Dawn
 
-Arpit Jalan publishes the [theme](colors.toml), wallpaper setup script,
-illustrated guide and original artwork under the [MIT License](LICENSE).
+Arpit Jalan publishes the [theme](colors.toml), [installer](install),
+[wallpaper helper](setup-wallpapers), illustrated guide and original
+artwork under the [MIT License](LICENSE).
 The picker preview is a drawing made from Dawn’s cover art and colors.
 The illustrations use vector shapes and system font names. They contain
 no stock photographs, embedded font files or third-party logos.

@@ -1,0 +1,48 @@
+#!/usr/bin/env bash
+# Bash must read the entire block before starting an install from a pipe.
+(
+  set -euo pipefail
+  exec </dev/null
+
+  if [[ $# -gt 1 || ($# -eq 1 && $1 != --preview) ]]; then
+    echo "Usage: install [--preview]" >&2
+    exit 1
+  fi
+  if (( EUID == 0 )); then
+    echo "Run this from your Omarchy account without sudo." >&2
+    exit 1
+  fi
+  for tool in git omarchy; do
+    if ! command -v "$tool" >/dev/null; then
+      echo "Starship Dawn needs $tool on your PATH." >&2
+      exit 1
+    fi
+  done
+
+  themes="${HOME:?}/.config/omarchy/themes"
+  dawn="$themes/starship-dawn"
+  if [[ -e $dawn || -L $dawn ]]; then
+    echo "Leaving the existing $dawn untouched." >&2
+    exit 1
+  fi
+
+  # Keep failed downloads and incomplete wallpaper sets out of the final folder.
+  mkdir -p -- "$themes"
+  stage=$(mktemp -d "$themes/.starship-dawn.XXXXXXXX")
+  trap 'rm -rf -- "$stage"' EXIT
+  git clone --quiet --branch main https://github.com/arpitjalan/omarchy-starship-dawn.git "$stage"
+  "$stage/setup-wallpapers" >/dev/null
+  mv --no-target-directory --update=none-fail -- "$stage" "$dawn"
+  trap - EXIT
+  echo "Installed Starship Dawn with all six wallpapers."
+
+  if [[ ${1:-} == --preview ]]; then
+    omarchy agent look theme "$dawn"
+  else
+    # Give Omarchy the terminal for interactive prompts when Bash read a pipe.
+    if (: </dev/tty) 2>/dev/null; then
+      exec </dev/tty
+    fi
+    omarchy theme set starship-dawn
+  fi
+)

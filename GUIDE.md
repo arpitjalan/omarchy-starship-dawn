@@ -183,7 +183,7 @@ word will change. The border will keep the colors of the launch.
 
 **1. Make a practice copy.** If Dawn isn’t installed yet, open **Preview
 Dawn before switching** under [Installation](README.md#installation) and
-run that block to keep your current theme active. Keep this terminal open
+run that command to keep your current theme active. Keep this terminal open
 so it remembers the folder names. Continue only after the copy succeeds.
 If the folder already exists, change `dawn-study` to a new name and repeat
 this step.

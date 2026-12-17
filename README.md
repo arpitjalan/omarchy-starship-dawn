@@ -34,50 +34,46 @@ and apricot.
 
 ## Installation
 
-**Copy and run this one command** in Bash on Omarchy. It installs
-Starship Dawn, copies all six wallpapers from Omarchy’s
-[stock collection](https://github.com/omacom/omarchy-themes-backgrounds)
-and switches to Dawn with **Flight 14 Dawn** first.
+Run this in your Omarchy terminal to install Starship Dawn, set up all
+six wallpapers and switch to **Flight 14 Dawn**.
 
 ```bash
-(dawn=~/.config/omarchy/themes/starship-dawn; if [[ -e $dawn || -L $dawn ]]; then echo "$dawn already exists" >&2; exit 1; fi; git clone https://github.com/arpitjalan/omarchy-starship-dawn.git "$dawn" && "$dawn/setup-wallpapers" && omarchy theme set starship-dawn)
+curl -fsSL https://github.com/arpitjalan/omarchy-starship-dawn/raw/main/install | bash
 ```
 
-The command leaves any existing Dawn folder or symlink untouched.
-It switches themes only after all six wallpapers are ready.
-
-<details>
-<summary>Already installed Dawn but seeing the Omarchy logo?</summary>
-
-If you used `omarchy theme install` or the wallpaper setup stopped after
-cloning, run this command to finish setup without reinstalling.
-
-```bash
-~/.config/omarchy/themes/starship-dawn/setup-wallpapers && omarchy theme set starship-dawn
-```
-
-If a stock image is missing, check `pacman -Q omarchy-themes-backgrounds`
-and retry after restoring the missing file.
-
-</details>
+This runs the [installer](install) from `main` as your user. It leaves
+existing Dawn folders and symlinks untouched and switches themes only
+after the [wallpaper helper](setup-wallpapers) has copied all six images
+from your local [Omarchy collection](https://github.com/omacom/omarchy-themes-backgrounds).
 
 <details>
 <summary>Preview Dawn before switching</summary>
 
-For a fresh install, use this block instead of the command above.
-It prints the path to a preview image and leaves your desktop unchanged.
+For a fresh install, use this command instead. It installs Dawn and
+prints the path to a preview image while keeping your current theme active.
 
 ```bash
-dawn="$HOME/.config/omarchy/themes/starship-dawn"
-mkdir -p "$HOME/.config/omarchy/themes" &&
-  mkdir "$dawn" &&
-  git clone https://github.com/arpitjalan/omarchy-starship-dawn.git "$dawn" &&
-  "$dawn/setup-wallpapers" &&
-  omarchy agent look theme "$dawn"
+curl -fsSL https://github.com/arpitjalan/omarchy-starship-dawn/raw/main/install | bash -s -- --preview
 ```
 
 To switch later, choose **Starship Dawn** in the theme picker or run
 `omarchy theme set starship-dawn`.
+
+</details>
+
+<details>
+<summary>Missing wallpapers or seeing the Omarchy logo?</summary>
+
+If the installer reports a missing stock image, check
+`pacman -Q omarchy-themes-backgrounds`. Restore the missing file and rerun
+the install command.
+
+If you already installed Dawn with `omarchy theme install`, run this
+command to add the wallpapers without reinstalling.
+
+```bash
+~/.config/omarchy/themes/starship-dawn/setup-wallpapers && omarchy theme set starship-dawn
+```
 
 </details>
 
