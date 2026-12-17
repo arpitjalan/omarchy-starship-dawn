@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 496" width="1000" height="496" role="img" aria-labelledby="title desc">
+  <title id="title">Dawn’s sixteen terminal colors</title>
+  <desc id="desc">Regular colors zero through seven are background, red, green, yellow, blue, magenta, cyan and foreground. Bright colors eight through fifteen are muted, six bright hues and bright foreground.</desc>
+  <defs>
+    <g id="comet">
+      <path d="M-69 0L-8-4V4Z" opacity=".55"/>
+      <circle r="17"/>
+    </g>
+  </defs>
+  <rect width="1000" height="496" fill="#1e282b"/>
+  <path d="M0 0H1000V64H0ZM500 64V496" stroke="#486356" fill="#172023"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="36" fill="#e2dac1">
+    <text x="180" y="44">Regular</text>
+    <text x="670" y="44">Bright</text>
+  </g>
+  <g font-family="'Liberation Mono', monospace" font-size="28">
+    <g transform="translate(0 98)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">0</text>
+      <circle cx="144" r="19" fill="#8ea399"/>
+      <use xlink:href="#comet" x="144" fill="#1e282b"/>
+      <text x="180" y="10" fill="#e2dac1">background</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">8</text>
+      <use xlink:href="#comet" x="634" fill="#8ea399"/>
+      <text x="670" y="10" fill="#8ea399">muted</text>
+    </g>
+    <g transform="translate(0 150)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">1</text>
+      <use xlink:href="#comet" x="144" fill="#fb948e"/>
+      <text x="180" y="10" fill="#fb948e">red</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">9</text>
+      <use xlink:href="#comet" x="634" fill="#ffb0a6"/>
+      <text x="670" y="10" fill="#ffb0a6">bright_red</text>
+    </g>
+    <g transform="translate(0 202)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">2</text>
+      <use xlink:href="#comet" x="144" fill="#a7c489"/>
+      <text x="180" y="10" fill="#a7c489">green</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">10</text>
+      <use xlink:href="#comet" x="634" fill="#c0df9e"/>
+      <text x="670" y="10" fill="#c0df9e">bright_green</text>
+    </g>
+    <g transform="translate(0 254)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">3</text>
+      <use xlink:href="#comet" x="144" fill="#e6bf7c"/>
+      <text x="180" y="10" fill="#e6bf7c">yellow</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">11</text>
+      <use xlink:href="#comet" x="634" fill="#ffda98"/>
+      <text x="670" y="10" fill="#ffda98">bright_yellow</text>
+    </g>
+    <g transform="translate(0 306)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">4</text>
+      <use xlink:href="#comet" x="144" fill="#8fb4df"/>
+      <text x="180" y="10" fill="#8fb4df">blue</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">12</text>
+      <use xlink:href="#comet" x="634" fill="#acd0ef"/>
+      <text x="670" y="10" fill="#acd0ef">bright_blue</text>
+    </g>
+    <g transform="translate(0 358)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">5</text>
+      <use xlink:href="#comet" x="144" fill="#d6a1c7"/>
+      <text x="180" y="10" fill="#d6a1c7">magenta</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">13</text>
+      <use xlink:href="#comet" x="634" fill="#f2b9d7"/>
+      <text x="670" y="10" fill="#f2b9d7">bright_magenta</text>
+    </g>
+    <g transform="translate(0 410)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">6</text>
+      <use xlink:href="#comet" x="144" fill="#80c1b2"/>
+      <text x="180" y="10" fill="#80c1b2">cyan</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">14</text>
+      <use xlink:href="#comet" x="634" fill="#a1ded1"/>
+      <text x="670" y="10" fill="#a1ded1">bright_cyan</text>
+    </g>
+    <g transform="translate(0 462)">
+      <text x="64" y="10" text-anchor="end" fill="#8ea399">7</text>
+      <use xlink:href="#comet" x="144" fill="#e2dac1"/>
+      <text x="180" y="10" fill="#e2dac1">foreground</text>
+      <text x="554" y="10" text-anchor="end" fill="#8ea399">15</text>
+      <use xlink:href="#comet" x="634" fill="#fff1d8"/>
+      <text x="670" y="10" fill="#fff1d8">bright_foreground</text>
+    </g>
+  </g>
+</svg>

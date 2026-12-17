@@ -1,0 +1,40 @@
+#!/usr/bin/env bash
+# Use the six stills already installed by omarchy-themes-backgrounds.
+set -euo pipefail
+cd -- "$(dirname -- "$0")"
+stock=/usr/share/omarchy/themes
+
+# Each entry pairs an Omarchy source with its name in Dawn's rotation.
+wallpapers=(
+  "starship/backgrounds/2-flight14-dawn.webp 1-flight14-dawn.webp"
+  "starship/backgrounds/1-starbase.webp 2-starbase-liftoff.webp"
+  "starship/backgrounds/3-engine-cluster.webp 3-engine-cluster.webp"
+  "starship/backgrounds/4-morning-pad.webp 4-morning-pad.webp"
+  "everforest/backgrounds/1-tree-tops.webp 5-tree-tops.webp"
+  "kanagawa/backgrounds/1-kanagawa.jpg 6-kanagawa.jpg"
+)
+
+if [[ -L backgrounds ]]; then
+  echo "Refusing to write through a backgrounds symlink." >&2
+  exit 1
+fi
+
+# Check the whole set first. Never replace a different wallpaper.
+for pair in "${wallpapers[@]}"; do
+  read -r source name <<< "$pair"
+  if [[ ! -f $stock/$source || ! -r $stock/$source ]]; then
+    echo "Missing $stock/$source. Check the omarchy-themes-backgrounds package." >&2
+    exit 1
+  fi
+  if [[ -L backgrounds/$name ]] || { [[ -e backgrounds/$name ]] && ! cmp -s "$stock/$source" "backgrounds/$name"; }; then
+    echo "Move backgrounds/$name aside before running this again." >&2
+    exit 1
+  fi
+done
+
+mkdir -p backgrounds
+for pair in "${wallpapers[@]}"; do
+  read -r source name <<< "$pair"
+  cp --update=none --no-target-directory "$stock/$source" "backgrounds/$name"
+done
+echo "All six stock wallpapers are ready in $PWD/backgrounds."

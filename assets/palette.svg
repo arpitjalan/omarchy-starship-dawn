@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">The colors of Starship Dawn</title>
+  <desc id="desc">Six colored suns rise over a dark teal horizon in blue, cyan, green, rose, apricot and warm ivory.</desc>
+  <defs>
+    <linearGradient id="horizon">
+      <stop stop-color="#8fb4df"/><stop offset=".2" stop-color="#80c1b2"/>
+      <stop offset=".4" stop-color="#a7c489"/><stop offset=".6" stop-color="#e7a0af"/>
+      <stop offset=".8" stop-color="#ffab73"/><stop offset="1" stop-color="#e2dac1"/>
+    </linearGradient>
+    <clipPath id="sky"><path d="M0 0H1200V140H0Z"/></clipPath>
+    <path id="glint" fill="currentColor" d="M-57 149H59L24 152H-57ZM-40 159H35L19 162H-38ZM-25 168H26L-13 171H-25Z"/>
+  </defs>
+  <path fill="#1e282b" d="M0 0H1200V260H0Z"/>
+  <g clip-path="url(#sky)">
+    <path d="M0 152Q570 28 1200 74" stroke="#8ea399" fill="none" stroke-dasharray="3 8"/>
+    <circle cx="110" cy="130" r="48" fill="#8fb4df"/>
+    <circle cx="306" cy="100" r="48" fill="#80c1b2"/>
+    <circle cx="502" cy="78" r="48" fill="#a7c489"/>
+    <circle cx="698" cy="65" r="48" fill="#e7a0af"/>
+    <circle cx="894" cy="63" r="48" fill="#ffab73"/>
+    <circle cx="1090" cy="68" r="48" fill="#e2dac1"/>
+  </g>
+  <path fill="url(#horizon)" d="M0 139H1200V141H0Z"/>
+  <g opacity=".72">
+    <use xlink:href="#glint" x="110" color="#8fb4df"/>
+    <use xlink:href="#glint" x="306" color="#80c1b2"/>
+    <use xlink:href="#glint" x="502" color="#a7c489"/>
+    <use xlink:href="#glint" x="698" color="#e7a0af"/>
+    <use xlink:href="#glint" x="894" color="#ffab73"/>
+    <use xlink:href="#glint" x="1090" color="#e2dac1"/>
+  </g>
+  <g font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" font-size="31">
+    <text x="110" y="227" fill="#8fb4df">#8FB4DF</text>
+    <text x="306" y="227" fill="#80c1b2">#80C1B2</text>
+    <text x="502" y="227" fill="#a7c489">#A7C489</text>
+    <text x="698" y="227" fill="#e7a0af">#E7A0AF</text>
+    <text x="894" y="227" fill="#ffab73">#FFAB73</text>
+    <text x="1090" y="227" fill="#e2dac1">#E2DAC1</text>
+  </g>
+</svg>

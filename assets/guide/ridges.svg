@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 348" width="1000" height="348" role="img" aria-labelledby="title desc">
+  <title id="title">Four depths of ink</title>
+  <desc id="desc">From the sky to the nearest ridge, the four backgrounds get darker. The ivory lettering stays the same across all four.</desc>
+  <defs>
+    <path id="tree" d="M0 0L-12 0L-5-12L-10-10L-4-21L-8-20L-3-32L-6-29L0-46L6-29L3-32L8-20L4-21L10-10L5-12L12 0Z"/>
+    <g id="pines">
+      <use xlink:href="#tree" transform="translate(0 0) scale(.72 .94)"/>
+      <use xlink:href="#tree" transform="translate(14 1) scale(.63 .63)"/>
+      <use xlink:href="#tree" transform="translate(30 2) scale(1 1.42)"/>
+      <use xlink:href="#tree" transform="translate(47 2) scale(.8 1.15)"/>
+      <use xlink:href="#tree" transform="translate(62 0) scale(.64 .7)"/>
+    </g>
+    <path id="star" d="M0-8Q0 0 7 0Q0 0 0 8Q0 0-7 0Q0 0 0-8Z"/>
+  </defs>
+  <rect width="1000" height="348" fill="#2b383b"/>
+  <circle cx="734" cy="112" r="63" fill="#ffab73"/>
+  <g fill="#e7a0af">
+    <path d="M565 89L636 85L712 89ZM730 70L822 66L861 70Z"/>
+    <use xlink:href="#star" x="519" y="45"/><use xlink:href="#star" x="931" y="32"/>
+    <circle cx="583" cy="65" r="2"/><circle cx="849" cy="30" r="2"/><circle cx="884" cy="81" r="2.5"/>
+  </g>
+  <path fill="#1e282b" d="M0 88H421L542 79L580 91L616 92L727 129L800 93L834 90L919 62L948 66L1000 48V348H0Z"/>
+  <g fill="#172023">
+    <path d="M0 173H392L515 147L577 144L649 167L676 165L806 198L924 152L1000 144V348H0Z"/>
+    <use xlink:href="#pines" transform="translate(512 150) scale(.56 .42)"/>
+    <use xlink:href="#pines" transform="translate(549 147) scale(.48 .54)"/>
+    <use xlink:href="#pines" transform="translate(576 149) rotate(16) scale(.69 .49)"/>
+    <use xlink:href="#pines" transform="translate(620 162) rotate(12) scale(.65 .36)"/>
+    <use xlink:href="#pines" transform="translate(937 156) scale(.91 .8)"/>
+  </g>
+  <g fill="#11181a">
+    <path d="M0 264H382L556 243L620 250L739 222L850 171L916 173L1000 127V348H0Z"/>
+    <use xlink:href="#pines" transform="translate(637 253) scale(.63 .66)"/>
+    <use xlink:href="#pines" transform="translate(679 242) scale(.72 .58)"/>
+    <use xlink:href="#pines" transform="translate(728 232) scale(.83 .78)"/>
+    <use xlink:href="#pines" transform="translate(781 206) scale(.72 1.12)"/>
+    <use xlink:href="#pines" transform="translate(831 184) scale(.82 .92)"/>
+    <use xlink:href="#pines" transform="translate(888 184) scale(1 1.32)"/>
+    <use xlink:href="#pines" transform="translate(952 156) scale(1.05 1.67)"/>
+  </g>
+  <g font-family="'Liberation Mono', monospace" font-size="30" fill="#e2dac1">
+    <text x="36" y="53">lighter_background</text>
+    <text x="36" y="141">background</text>
+    <text x="36" y="227">dark_background</text>
+    <text x="36" y="318">darker_background</text>
+  </g>
+</svg>

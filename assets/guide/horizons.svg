@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 204" width="720" height="204" role="img" aria-labelledby="title desc">
+  <title id="title">Three colors reflected in Starship Dawn</title>
+  <desc id="desc">Three suns sit behind a rocket, a pine forest and a breaking wave. Their reflections show Dawn’s apricot accent, sage green and ivory text.</desc>
+  <defs>
+    <path id="pine" d="M0 0L-12 0L-5-11L-10-10L-4-21L-8-19L-3-30L-6-28L0-44L6-28L3-30L8-19L4-21L10-10L5-11L12 0Z"/>
+    <path id="spark" d="M0-6Q0 0 5 0Q0 0 0 6Q0 0-5 0Q0 0 0-6Z"/>
+    <path id="reflection" d="M-120 0H120V2H-120ZM-55 5H61L42 9H-43ZM-33 13H48L28 16H-41ZM-25 20H26L18 23H-13ZM-11 27H17L4 29Z"/>
+  </defs>
+  <rect width="720" height="204" fill="#1e282b"/>
+  <path fill="#1c1c1e" d="M0 0H240V140H0Z"/>
+  <path fill="#2d353b" d="M240 0H480V140H240Z"/>
+  <path fill="#1f1f28" d="M480 0H720V140H480Z"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="25" text-anchor="middle">
+    <text x="120" y="34" fill="#f5f5f7">Starship</text>
+    <text x="360" y="34" fill="#d3c6aa">Everforest</text>
+    <text x="600" y="34" fill="#dcd7ba">Kanagawa</text>
+  </g>
+
+  <!-- Stock accent, green and foreground above the horizon. -->
+  <g transform="translate(120 140)">
+    <path fill="#ff9f0a" d="M-48 0A58 58 0 1 1 48 0Z"/>
+    <use xlink:href="#spark" x="-73" y="-58" fill="#ff9f0a"/>
+    <circle cx="65" cy="-39" r="1.5" fill="#ff9f0a"/>
+    <path fill="#1c1c1e" d="M0-83Q-4-79-5-72L-10-65V-61L-5-63V-36L-10-28V-24L-5-25V-22H5V-25L10-24V-28L5-36V-63L10-61V-65L5-72Q4-79 0-83Z"/>
+    <path fill="#1c1c1e" d="M-62 0V-15Q-50-24-38-17Q-26-24-17-11Q-9-14-5-6L-7 0ZM62 0V-21Q53-29 42-20Q28-23 26-13Q14-16 6-4L8 0Z"/>
+  </g>
+  <g transform="translate(360 140)">
+    <path fill="#a7c080" d="M-48 0A58 58 0 1 1 48 0Z"/>
+    <use xlink:href="#spark" x="67" y="-56" fill="#a7c080"/>
+    <circle cx="-70" cy="-33" r="1.5" fill="#a7c080"/>
+    <g fill="#2d353b">
+      <use xlink:href="#pine" transform="translate(-50 -5) scale(.85 1.15)"/>
+      <use xlink:href="#pine" transform="translate(-35 -7) scale(1.25 1.55)"/>
+      <use xlink:href="#pine" transform="translate(-21 -8) scale(.9 1.02)"/>
+      <use xlink:href="#pine" transform="translate(-9 -3) scale(.7 .78)"/>
+      <use xlink:href="#pine" transform="translate(6 -2) scale(.65 .6)"/>
+      <use xlink:href="#pine" transform="translate(18 -3) scale(.8 .98)"/>
+      <use xlink:href="#pine" transform="translate(33 -5) scale(1.05 1.22)"/>
+      <use xlink:href="#pine" transform="translate(48 -6) scale(.9 .85)"/>
+      <path d="M-60 0V-20L-27-16L0-8L28-12L60-16V0Z"/>
+    </g>
+  </g>
+  <g transform="translate(600 140)">
+    <path fill="#dcd7ba" d="M-48 0A58 58 0 1 1 48 0Z"/>
+    <use xlink:href="#spark" x="72" y="-47" fill="#dcd7ba"/>
+    <circle cx="-63" cy="-61" r="1.5" fill="#dcd7ba"/>
+    <path fill="#1f1f28" d="M-60 0V-13C-43-21-43-60-13-64Q10-67 21-49Q15-54 10-53Q16-50 15-43Q9-51 1-48C-17-43-12-17 9-13Q30-9 60-26V0Z"/>
+    <path fill="#dcd7ba" d="M-48-5C-30-14-36-50-8-56C-31-46-24-17-48-5ZM-31-4Q-21-13-21-26Q-19-9-6-4Z"/>
+    <path fill="#1f1f28" d="M6-14L24-31L29-31L45-17Z"/>
+    <circle cx="24" cy="-45" r="2" fill="#1f1f28"/>
+    <circle cx="19" cy="-39" r="1.3" fill="#1f1f28"/>
+  </g>
+
+  <!-- Dawn’s corresponding colors below the horizon. -->
+  <g font-family="'Liberation Sans', Arial, sans-serif" font-size="21" text-anchor="middle">
+    <g fill="#ffab73">
+      <use xlink:href="#reflection" x="120" y="140"/>
+      <text x="120" y="191">Apricot accent</text>
+    </g>
+    <g fill="#a7c489">
+      <use xlink:href="#reflection" x="360" y="140"/>
+      <text x="360" y="191">Sage green</text>
+    </g>
+    <g fill="#e2dac1">
+      <use xlink:href="#reflection" x="600" y="140"/>
+      <text x="600" y="191">Ivory text</text>
+    </g>
+  </g>
+</svg>

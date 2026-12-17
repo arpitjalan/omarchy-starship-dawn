@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 560" width="1440" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Starship Dawn · A dark theme for Omarchy</title>
+  <desc id="desc">A rocket rises in front of an apricot sun. Dark pines overlook the light reflected on the water.</desc>
+  <defs>
+    <radialGradient id="sky" cx="74%" cy="86%" r="74%" gradientTransform="translate(0 -1.05) scale(1 2.2)">
+      <stop stop-color="#ffab73"/>
+      <stop offset=".22" stop-color="#b97671"/>
+      <stop offset=".39" stop-color="#53756c"/>
+      <stop offset=".65" stop-color="#29464a"/>
+      <stop offset="1" stop-color="#13262e"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffedbc"/>
+      <stop offset=".48" stop-color="#ffab73"/>
+      <stop offset=".85" stop-color="#fb948e"/>
+      <stop offset="1" stop-color="#b16871"/>
+    </linearGradient>
+    <linearGradient id="plume" x2="0" y2="1">
+      <stop stop-color="#fff1d8"/>
+      <stop offset=".55" stop-color="#ffe0b0"/>
+      <stop offset="1" stop-color="#e7a0af"/>
+    </linearGradient>
+    <linearGradient id="smoke">
+      <stop stop-color="#496568"/>
+      <stop offset=".5" stop-color="#d08178"/>
+      <stop offset="1" stop-color="#ffd39d"/>
+    </linearGradient>
+    <linearGradient id="water" x2="0" y2="1">
+      <stop stop-color="#739087"/>
+      <stop offset=".23" stop-color="#456569"/>
+      <stop offset="1" stop-color="#203842"/>
+    </linearGradient>
+    <path id="spark" d="M0-18Q1-2 13 0Q1 1 0 18Q-1 1-13 0Q-1-2 0-18" fill="#fff1d8"/>
+    <g id="pine">
+      <path d="M0-100L-8-77L-4-79L-13-61L-7-63L-18-44L-10-47L-24-25L-13-29L-29-7L-2-11V0H2V-11L27-7L13-28L23-25L10-49L17-45L7-65L14-61L4-80L8-77Z"/>
+    </g>
+    <g id="grove">
+      <use xlink:href="#pine" transform="scale(.8 1)"/>
+      <use xlink:href="#pine" transform="translate(20 0) scale(.62)"/>
+      <use xlink:href="#pine" transform="translate(43 1) scale(.8 .88)"/>
+      <use xlink:href="#pine" transform="translate(68 0) scale(.9 1.28)"/>
+      <use xlink:href="#pine" transform="translate(94 2) scale(.6 .69)"/>
+      <use xlink:href="#pine" transform="translate(110 1) scale(.4)"/>
+    </g>
+    <path id="vapor" d="M0 0Q-48 4-51 45Q-94 18-116 60Q-160 32-187 68Q-220 35-252 47Q-265-13-312 7Q-337-23-371 2L-420 111H0Z"/>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0H1440V560H0Z"/>
+  <g fill="#fff1d8">
+    <circle cx="68" cy="78" r="1.7"/><circle cx="197" cy="46" r="1.5"/><circle cx="286" cy="62" r="1"/>
+    <circle cx="495" cy="37" r="1.5"/><circle cx="552" cy="152" r="1.8"/><circle cx="617" cy="72" r="2"/>
+    <circle cx="710" cy="36" r="1.3"/><circle cx="719" cy="177" r="1.5"/><circle cx="863" cy="93" r="1.8"/>
+    <circle cx="834" cy="27" r="1"/><circle cx="936" cy="53" r="1.5"/><circle cx="1296" cy="77" r="1.7"/>
+    <circle cx="1356" cy="113" r="2"/><circle cx="1410" cy="28" r="1.2"/><circle cx="935" cy="134" r="1.6"/>
+    <circle cx="1240" cy="18" r="1.5"/><circle cx="611" cy="369" r="1.7"/><circle cx="731" cy="289" r="2.3"/>
+    <circle cx="47" cy="296" r="1.8"/><circle cx="528" cy="409" r="1"/><circle cx="652" cy="236" r="1.5"/>
+  </g>
+  <use xlink:href="#spark" transform="translate(678 134) scale(.83)"/>
+  <use xlink:href="#spark" transform="translate(1186 53) scale(.62)"/>
+  <use xlink:href="#spark" transform="translate(779 213) scale(.55)"/>
+  <use xlink:href="#spark" transform="translate(1330 169) scale(.84)"/>
+
+  <!-- Sunrise and orbital track -->
+  <g stroke="#ffe4b0" fill="none">
+    <circle cx="1064" cy="340" r="256" opacity=".5"/>
+    <circle cx="1064" cy="340" r="242" opacity=".6" stroke-dasharray="1 9" stroke-width="2"/>
+    <path d="M580 325Q1068 245 1410-45" opacity=".6"/>
+  </g>
+  <circle cx="1265" cy="62" r="5" fill="#ffda98"/>
+  <circle cx="1064" cy="340" r="220" fill="url(#sun)"/>
+  <path fill="#ffdda8" opacity=".66" d="M662 341l75-9 48 1 50-5 97 10zm600-64 89-7 102 3 123-10v14zM730 266l115-3 83 4z"/>
+  <path fill="#bd7275" opacity=".55" d="M846 312l46-3 86 5h-132zm293 7 144-5v5zM855 360l138-8 31 7zm334-60 88-6v5z"/>
+
+  <!-- Starship in silhouette -->
+  <g transform="translate(1064 46)">
+    <path fill="#ef9685" d="M-14 207L-43 369H45L14 207Z"/>
+    <path fill="url(#plume)" d="M-12 207L-24 335L-49 375H52L25 332L12 207Z"/>
+    <path fill="#fff8cc" d="M-6 210L0 333L7 210Z"/>
+    <path fill="#12252c" d="M0 0Q-11 11-13 39L-27 57V66L-13 61V81L-22 114V123L-13 121V169L-26 194V205L-14 202V210H14V202L26 205V194L13 169V121L22 123V114L13 81V61L27 66V57L13 39Q11 11 0 0Z"/>
+    <path fill="#607973" d="M0 3Q10 22 10 41V112H3V36Z"/>
+    <path fill="#d4c6a2" d="M1 5Q12 20 12 41V113H9V40Q8 20 1 5M9 118H12V201H9Z"/>
+    <path fill="#4d6868" d="M2 118H8V200H2Z"/>
+    <path fill="#fff1d8" d="M-12 210H12L9 228L5 216L0 234L-5 216L-9 228Z"/>
+  </g>
+
+  <!-- Smoke, distant ridges and sea -->
+  <use xlink:href="#vapor" fill="url(#smoke)" transform="translate(1064 367)"/>
+  <use xlink:href="#vapor" fill="url(#smoke)" transform="translate(1064 371) scale(-1 .9)"/>
+  <path fill="#e79582" d="M878 461Q900 402 960 426Q958 404 989 404Q994 379 1021 382Q1033 346 1064 350Q1110 348 1117 395Q1149 389 1162 416Q1227 394 1241 464Z"/>
+  <path fill="#ffdb9d" d="M930 460Q972 422 997 438Q1007 411 1026 417Q1020 365 1064 366Q1099 367 1098 409Q1130 405 1139 435Q1161 424 1194 460Z"/>
+  <path fill="#ffeece" d="M1006 461Q1005 432 1040 430Q1040 401 1062 398Q1087 399 1089 433Q1119 427 1127 461Z"/>
+  <path fill="#466364" d="M0 367L151 438L250 426L328 442L460 420L512 431L577 409L674 375L711 384L765 410L792 407L881 441L974 460H0ZM1170 460L1258 422L1305 426L1360 384L1440 353V461Z"/>
+  <path fill="#2c4850" d="M0 380Q109 392 212 456L357 448L451 461L628 432L692 425L810 445L900 466H0ZM1200 463L1292 427L1340 433L1440 398V465Z"/>
+  <path fill="url(#water)" d="M0 459H1440V560H0Z"/>
+  <path fill="#ffcd92" d="M853 459H1290L1136 464L1193 469L981 471L1027 466ZM974 475l148-1 47 4-184 1zm37 10 130-1-18 3-137 3zm26 9 53-1 18 3-104 1zm-43 9 99-1 33 4-133-1zm30 13 82-2-39 5zm20 10 54 1-87 3zm-5 13 56-2-25 5z"/>
+  <path fill="#a3b5a9" opacity=".78" d="M749 479l159-2 17 2-102 1zm405 16 177-6-11 5zm-472 25 264-6-41 5zm178-20 102-4-35 5zm278 36 122-5-37 5zM720 540l245-3-70 5z"/>
+  <g fill="#20383b">
+    <path d="M0 416Q107 423 191 477T506 495L652 455L725 469L840 493L409 525L0 535ZM1176 482L1342 440L1440 412V490Z"/>
+    <use xlink:href="#grove" transform="translate(495 499) scale(.65 .43)"/>
+    <use xlink:href="#grove" transform="translate(554 485) scale(.47 .49)"/>
+    <use xlink:href="#grove" transform="translate(592 473) scale(.47 .4)"/>
+    <use xlink:href="#grove" transform="translate(636 465) scale(.54 .45)"/>
+    <use xlink:href="#grove" transform="translate(681 472) scale(.5 .31)"/>
+    <use xlink:href="#grove" transform="translate(725 481) scale(.57 .27)"/>
+    <use xlink:href="#grove" transform="translate(1291 463) scale(.6 .4)"/>
+    <use xlink:href="#grove" transform="translate(1342 465) scale(.9 .65)"/>
+  </g>
+  <g fill="#10232a">
+    <path d="M0 425L101 471L216 490L309 512L410 513L501 519L580 524L703 537L826 560H0ZM1139 560L1246 534L1316 507L1413 494L1440 480V560Z"/>
+    <use xlink:href="#grove" transform="translate(3 481) scale(.93 1.04)"/>
+    <use xlink:href="#grove" transform="translate(105 495) scale(.95 .72)"/>
+    <use xlink:href="#grove" transform="translate(207 518) scale(.85 .57)"/>
+    <use xlink:href="#grove" transform="translate(298 524) scale(.8 .41)"/>
+    <use xlink:href="#grove" transform="translate(373 524) scale(.76 .57)"/>
+    <use xlink:href="#grove" transform="translate(443 530) scale(.83 .66)"/>
+    <use xlink:href="#grove" transform="translate(527 531) scale(.77 .5)"/>
+    <use xlink:href="#grove" transform="translate(603 538) scale(.88 .33)"/>
+    <use xlink:href="#grove" transform="translate(1240 546) scale(.96 .47)"/>
+    <use xlink:href="#grove" transform="translate(1334 528) scale(.87 .85)"/>
+  </g>
+
+  <g font-family="Georgia, 'Times New Roman', serif" fill="#fff1d8">
+    <text x="94" y="246" font-size="163" letter-spacing="-6">Starship</text>
+    <text x="90" y="394" font-size="168" letter-spacing="-5" font-style="italic" fill="#ffbe8d">Dawn</text>
+  </g>
+  <path d="M512 356H624" stroke="#ffbe8d" stroke-width="1.5"/>
+  <use xlink:href="#spark" transform="translate(568 356) scale(1.44)"/>
+  <text x="104" y="97" font-family="Arial, sans-serif" font-size="21" font-weight="bold" letter-spacing="5" fill="#b4cfbd">A DARK THEME FOR OMARCHY</text>
+</svg>

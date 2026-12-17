@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 368" width="1000" height="368" role="img" aria-labelledby="title desc">
+  <title id="title">Reading the colors in a launch log</title>
+  <desc id="desc">The focused window has a rose to apricot border. Muted lettering marks the date. Ivory words sit on ink, a pine green highlight marks a selected phrase and apricot draws the eye to Save.</desc>
+  <defs>
+    <linearGradient id="border" x2="0" y2="1">
+      <stop stop-color="#e7a0af"/><stop offset="1" stop-color="#ffab73"/>
+    </linearGradient>
+  </defs>
+  <path fill="#11181a" d="M0 0H1000V368H0Z"/>
+  <rect x="40" y="34" width="550" height="300" rx="12" fill="#1e282b" stroke="url(#border)" stroke-width="4" stroke-opacity=".933"/>
+  <text x="76" y="85" fill="#8ea399" font-family="'Liberation Mono', monospace" font-size="26">FLIGHT 14   /   05:42</text>
+  <rect x="72" y="158" width="254" height="46" rx="3" fill="#486356"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="39" fill="#e2dac1">
+    <text x="76" y="142">The pad is still.</text>
+    <text x="76" y="192" textLength="222" lengthAdjust="spacingAndGlyphs" fill="#fff1d8">First light hits</text>
+    <text x="334" y="192">the tower.</text>
+  </g>
+  <rect x="76" y="254" width="138" height="52" rx="6" fill="#ffab73"/>
+  <text x="145" y="290" text-anchor="middle" fill="#1e282b" font-family="'Liberation Sans', sans-serif" font-size="30" font-weight="bold">Save</text>
+  <g fill="none" stroke="#8ea399" stroke-width="1.6">
+    <path d="M590 34H674M435 77H674M350 132H674M318 181L346 214H650L674 188M531 237H674M230 281H638L674 303"/>
+  </g>
+  <g stroke="#11181a" stroke-width="1.5">
+    <circle cx="590" cy="34" r="6" fill="#e7a0af"/>
+    <circle cx="435" cy="77" r="6" fill="#8ea399"/>
+    <circle cx="350" cy="132" r="6" fill="#e2dac1"/>
+    <circle cx="318" cy="181" r="6" fill="#fff1d8"/>
+    <circle cx="531" cy="237" r="6" fill="#8ea399"/>
+    <circle cx="230" cy="281" r="6" fill="#ffab73"/>
+  </g>
+  <g font-family="'Liberation Mono', monospace" font-size="30" fill="#e2dac1">
+    <text x="699" y="44" fill="#e7a0af">active border</text>
+    <text x="699" y="87" fill="#8ea399">muted</text>
+    <text x="699" y="142">foreground</text>
+    <text x="699" y="198" fill="#c0df9e">selection</text>
+    <text x="699" y="247">background</text>
+    <text x="699" y="313" fill="#ffab73">accent</text>
+  </g>
+</svg>
